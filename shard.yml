@@ -1,0 +1,10 @@
+name: ara4195
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Memories with Pets Planner — Local planner for memories with pets with routine, tasks, deadlines and on-device reminders (ARA 4195, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4195:
+    main: src/main.cr
